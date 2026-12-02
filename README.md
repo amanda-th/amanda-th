@@ -67,7 +67,7 @@
 
 ---
 
-### ╭ ‧₊˚ communities (orkut style) ✧
+### ╭ ‧₊˚ things i'm into ✧
 
 ```text
  [x] games ................. league of legends, fnaf
