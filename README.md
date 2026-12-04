@@ -66,17 +66,6 @@
 
 ---
 
-### ╭ ‧₊˚ github stats ( ˶ˆ ᗜ ˆ˵ )
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=amanda-th&show_icons=true&title_color=ff9ec7&icon_color=ff9ec7&text_color=777777&bg_color=ffffff&hide_border=true&border_radius=10" height="160" alt="stats graph" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanda-th&layout=compact&title_color=ff9ec7&text_color=777777&bg_color=ffffff&hide_border=true&border_radius=10" height="160" alt="top languages" />
-
-</div>
-
----
-
 ### ╭ ‧₊˚ projects
 
 | | project | what it is |
