@@ -15,7 +15,7 @@
 +------------------------------------------------+
 ```
 
-**˚ ༘ ೀ⋆｡˚ i like knowing how things work, from the circuit to the app! ♡**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&weight=400&size=15&pause=1000&color=FF9EC7&center=true&vCenter=true&width=435&lines=i+like+knowing+how+things+work!+♡;from+the+circuit+to+the+app+♡" alt="Typing SVG" /></a>
 
 ![semester](https://img.shields.io/badge/6th_semester-ff9ec7?style=flat-square)
 ![status](https://img.shields.io/badge/status-wip_xD-ffd6e8?style=flat-square)
@@ -49,10 +49,31 @@
  loading skills...
 
  esp32 / freertos   [■■■■■■■□□□]  70%
- c                  [■■■■■■■■□□]  80%
+ c / c++            [■■■■■■■■□□]  80%
  git & github       [■■■■□□□□□□]  40%
  vhdl               [■■□□□□□□□□]  20%   ya-ha! we're getting there
 ```
+
+<div align="center">
+  
+**˚ ༘ ೀ⋆｡˚ tech stack & tools ˚ ༘ ೀ⋆｡˚**
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,arduino,linux,git,github,firebase,figma,latex,vscode&theme=light&perline=7" alt="My Skills" />
+</a>
+
+</div>
+
+---
+
+### ╭ ‧₊˚ github stats ( ˶ˆ ᗜ ˆ˵ )
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=amanda-th&show_icons=true&title_color=ff9ec7&icon_color=ff9ec7&text_color=777777&bg_color=ffffff&hide_border=true&border_radius=10" height="160" alt="stats graph" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanda-th&layout=compact&title_color=ff9ec7&text_color=777777&bg_color=ffffff&hide_border=true&border_radius=10" height="160" alt="top languages" />
+
+</div>
 
 ---
 
@@ -71,7 +92,8 @@
 
 ```text
  [x] games ................. league of legends, fnaf
- [x] cinema ................ sci-fi, horror, star wars, south park & family guy
+ [x] music ................. kpop, electronic, santos bravos
+ [x] cinema ................ sci-fi, horror, star wars
  [x] animals ............... primates, birds
  [x] curious about ai ...... "how does this actually work?"
 ```
