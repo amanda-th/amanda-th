@@ -15,7 +15,7 @@
 +------------------------------------------------+
 ```
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&weight=400&size=15&pause=1000&color=FF9EC7&center=true&vCenter=true&width=435&lines=i+like+knowing+how+things+work!+♡;from+the+circuit+to+the+app+♡" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&weight=400&size=15&pause=1000&color=FF9EC7&center=true&vCenter=true&width=435&lines=i+like+knowing+how+things+work!+;from+the+circuit+to+the+app+" alt="Typing SVG" /></a>
 
 ![semester](https://img.shields.io/badge/6th_semester-ff9ec7?style=flat-square)
 ![status](https://img.shields.io/badge/status-wip_xD-ffd6e8?style=flat-square)
