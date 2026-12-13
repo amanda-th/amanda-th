@@ -1,128 +1,76 @@
 <div align="center">
 
-```text
-+------------------------------------------------+
-| amanda.exe                          [_][O][X]  |
-+------------------------------------------------+
-|                                                |
-|     /\_/\                                      |
-|    ( o.o )   hi, i'm amanda!                   |
-|     > ^ <    computer engineering @ uergs      |
-|              6th semester                      |
-|                                                |
-+------------------------------------------------+
-| Ready                                 online   |
-+------------------------------------------------+
-```
+### hi, i'm amanda ( ˶ˆ ᗜ ˆ˵ )
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&weight=400&size=15&pause=1000&color=FF9EC7&center=true&vCenter=true&width=435&lines=i+like+knowing+how+things+work!+;from+the+circuit+to+the+app+" alt="Typing SVG" /></a>
+computer engineering @ **uergs** · rio grande do sul  
+*i like knowing how things work — from the circuit to the app* ⊹ ࣪ ˖
 
-![semester](https://img.shields.io/badge/6th_semester-ff9ec7?style=flat-square)
-![status](https://img.shields.io/badge/status-wip_xD-ffd6e8?style=flat-square)
+[![linkedin](https://img.shields.io/badge/linkedin-ff9ec7?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-thum/)
+[![github](https://img.shields.io/badge/projects-ffd6e8?style=flat-square&logo=github&logoColor=333333)](https://github.com/amanda-th?tab=repositories)
 
 </div>
 
 ---
 
-### ╭ ‧₊˚ my profile ♡
+### currently building ✧
 
-```text
- name ........ amanda
- school ...... uergs (computer engineering)
- status ...... wip xD
- mood ........ ( ˶ˆ ᗜ ˆ˵ )
- fav drink ... coke zero
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/amanda-th/gira-circuitos">
+        <img src="https://raw.githubusercontent.com/amanda-th/gira-circuitos/main/assets/readme/home-desktop.jpg" alt="gira circuitos" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/amanda-th/gira-circuitos">gira-circuitos</a></strong> · <a href="https://amanda-th.github.io/gira-circuitos/">live app ↗</a>
+      <br />
+      lightweight bodyweight circuit workout web app with a frutiger aero / web 2.0 feel. features procedural svg exercise animations (ik/fk), a voice-guided timer, 4 color themes, and optional firebase sync.
+      <br /><br />
+      <sub><code>javascript</code> <code>svg</code> <code>firebase</code> <code>css</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/amanda-th/ninho-financas">
+        <img src="https://raw.githubusercontent.com/amanda-th/ninho-financas/main/assets/desktop-ice-cream.png" alt="ninho finanças" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/amanda-th/ninho-financas">ninho-financas</a></strong> · <a href="https://amanda-th.github.io/ninho-financas/">live app ↗</a>
+      <br />
+      cozy personal finance pwa for tracking credit card bills and monthly spending without feeling like a heavy spreadsheet. comes with 6 color palettes, daily pacing, chart.js breakdowns, csv import/export, and offline-first firebase sync.
+      <br /><br />
+      <sub><code>pwa</code> <code>javascript</code> <code>chart.js</code> <code>firebase</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### ╭ ‧₊˚ currently... (≧◡≦)
+### finished projects
 
-> **amanda** *(online)* says:
-> 🤖 teaching an **esp32** to recognize faces, one bit at a time ₍ᐢ•(ܫ)•ᐢ₎
->
-> 🌱 learning **git & github**, so if this profile looks empty, that's why! it's a wip xD
->
-> 🔌 trying to stop being scared of **vhdl** (っ˘̩╭╮˘̩)っ
+| project | what it is | stack |
+| :--- | :--- | :--- |
+| **[`portaria-sisop`](https://github.com/amanda-th/portaria-sisop)** | iot remote door lock system controlled via telegram with real-time task scheduling | `c++` `esp32` `freertos` |
+| **[`reconhecimento-facial`](https://github.com/amanda-th/reconhecimento-facial)** · [page ↗](https://amanda-th.github.io/reconhecimento-facial/) | face recognition on esp32 with feature extraction and matching built from scratch | `python` `c++` `esp32` |
+| **[`maquina-virtual-mv`](https://github.com/amanda-th/maquina-virtual-mv)** · [page ↗](https://amanda-th.github.io/maquina-virtual-mv/) | virtual machine, assembler, and linker implemented from the ground up | `c` |
 
-```text
- loading skills...
+> i like documenting what goes wrong and how i fixed it — most of my readmes are detailed because most of my projects started with something breaking.
 
- esp32 / freertos   [■■■■■■■□□□]  70%
- c / c++            [■■■■■■■■□□]  80%
- git & github       [■■■■□□□□□□]  40%
- vhdl               [■■□□□□□□□□]  20%   ya-ha! we're getting there
-```
+---
+
+### stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,linux,git,github,firebase,figma,latex,vscode&theme=light&perline=7" alt="tech stack" />
+  </a>
+</p>
+
+---
+
+### off the keyboard
+
+when i'm not debugging something, i'm usually playing *league of legends* or *fnaf*, listening to kpop / electronic music, watching sci-fi or horror movies, or going down rabbit holes about primates, birds, and how ai actually works ♡
+
+<br />
 
 <div align="center">
-  
-**˚ ༘ ೀ⋆｡˚ tech stack & tools ˚ ༘ ೀ⋆｡˚**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,arduino,linux,git,github,firebase,figma,latex,vscode&theme=light&perline=7" alt="My Skills" />
-</a>
-
-</div>
-
----
-
-### ╭ ‧₊˚ projects
-
-| | project | what it is |
-|:-:|:--|:--|
-| 🪞 | **[`reconhecimento-facial`](#)** | face recognition on esp32 with feature extraction and matching implemented by hand |
-| 🚪 | **[`portaria-sisop`](#)** | remote door lock with freertos, esp32 and telegram |
-| 💾 | **[`maquina-virtual-mv`](#)** | virtual machine, assembler and linker in c |
-| 💸 | **[`app-financas`](#)** | personal finance pwa with six color themes, because i like it when a useful tool is pretty |
-
----
-
-### ╭ ‧₊˚ things i'm into ✧
-
-```text
- [x] games ................. league of legends, fnaf
- [x] music ................. kpop, electronic, santos bravos
- [x] cinema ................ sci-fi, horror, star wars
- [x] animals ............... primates, birds
- [x] curious about ai ...... "how does this actually work?"
-```
-<div align="center">
-  
-```text
-+--------------------------------------------+
-| Windows Media Player             [_][O][X] |
-+--------------------------------------------+
-| File  View  Play  Tools  Help              |
-+--------------------------------------------+
-|                                            |
-|  now playing: bigbang - giiirip            |
-|                                            |
-+--------------------------------------------+
-| (>) (#)  |<  >|  --o-----------  vol       |
-| Ready                                      |
-+--------------------------------------------+
-```
-</div>
-
----
-
-### ╭ ‧₊˚ how i work ( ˶ˆ ᗜ ˆ˵ )
-
-> i document what goes wrong and how i fixed it. most of my readmes are long because most of my projects started with something breaking.
->
-> if you open one and see a section called "fase 3: the thing that didn't work," that's on purpose. ᕙ(`▿´)ᕗ
-
----
-<div align="center">
-  
-[![linkedin](https://img.shields.io/badge/linkedin-ff9ec7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-thum/)
-
-</div>
-
----
-
-<div align="center">
-
-**fun fact:** my profile picture is an orangutan, not a monkey. orangutans aren't monkeys! >:( 🦧
-
+  <sub>p.s. my profile picture is an orangutan, not a monkey. orangutans aren't monkeys >:( 🦧</sub>
 </div>
