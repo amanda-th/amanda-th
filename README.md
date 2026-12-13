@@ -67,7 +67,7 @@ computer engineering @ **uergs** · rio grande do sul
 
 ### off the keyboard
 
-when i'm not debugging something, i'm usually playing *league of legends* or *fnaf*, listening to kpop / electronic music, watching sci-fi or horror movies, or going down rabbit holes about primates, birds, and how ai actually works ♡
+when i'm not debugging something, i'm usually playing league of legends, listening to kpop / electronic / poprock music, watching sci-fi or horror movies, or going down rabbit holes about primates and birds !
 
 <br />
 
