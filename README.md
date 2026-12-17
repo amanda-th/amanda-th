@@ -29,7 +29,7 @@ computer engineering @ **uergs** · rio grande do sul
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/amanda-th/ninho-financas">
-        <img src="https://raw.githubusercontent.com/amanda-th/ninho-financas/main/assets/desktop-ice-cream.png" alt="ninho finanças" width="100%" />
+        <img src="https://github.com/amanda-th/ninho-financas/raw/main/assets/readme/desktop-ice-cream.png" alt="ninho finanças" width="100%" />
       </a>
       <br /><br />
       <strong><a href="https://github.com/amanda-th/ninho-financas">ninho-financas</a></strong> · <a href="https://amanda-th.github.io/ninho-financas/">live app ↗</a>
